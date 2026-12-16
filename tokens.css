@@ -31,6 +31,7 @@
   --sky-day-1: #ff8f66; --sky-day-2: #ffd3a0; --sky-day-3: #ffe4bd;
   --sun: #ff6a33; --sun-halo: #ffc48a; --sun-bloom: #fff1d8;
   --sea-night-1: #13243f; --sea-night-2: #070d1c; --sea-day-1: #2f74a8; --sea-day-2: #163c61;
+  --wall-top: #6f81fb;
   --sea-bar: #ff9a62; --sea-warm: #ffb070; --horizon: #ffe2bf;
 
   /* the glow behind the window, one per demo page (c-glass in the film) */
