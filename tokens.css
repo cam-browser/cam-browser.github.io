@@ -37,7 +37,7 @@
   /* the glow behind the window, one per demo page (c-glass in the film) */
   --glow-0: #e28058; --glow-1: #203b5e; --glow-2: #101625; --glow-3: #395945; --glow-4: #d9d2c6;
   --addr-0: #e3a68f; --addr-0-ink: #3a2318; --addr-1: #36485f; --addr-1-ink: #e6edf5; --addr-2: #383b45; --addr-2-ink: #e6e8ef;
-  --addr-3: #43594c; --addr-3-ink: #e8f1ea; --addr-4: #cec8be; --addr-4-ink: #2a2622;
+  --addr-side: #304b6e; --addr-3: #43594c; --addr-3-ink: #e8f1ea; --addr-4: #cec8be; --addr-4-ink: #2a2622;
 
   --font-display: "Space Mono", ui-monospace, "SF Mono", Menlo, monospace;
   --font-body: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;

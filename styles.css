@@ -9,8 +9,9 @@
 /* Hallmark · waive 6b · 44b passes; the head sits centred above a centred sun · the icon's sunrise is symmetric and the film centres every title */
 /* Hallmark · answered F8 · one pinned chapter: every part of the sunrise reads the single --hero timeline, nothing else on the page is scroll-linked */
 /* Hallmark · dismissed 46a · 25%, 4%, 62%, 3.4 MB, 769 MB and 893 MB are the project's own measurements, in its README and benchmarks/RESULTS.md */
+/* Hallmark · dismissed 58 · nine scenes of about fifty words each; the owner asked for a section for people moving over from Arc on top of the first eight */
 /* Hallmark · dismissed 42 · the nav is a floating glass pill like the app's own controls, named in the stamp */
-@import url("./tokens.css?v=2");
+@import url("./tokens.css?v=3");
 @import url("./base.css");
 
 body { font-weight: 500; letter-spacing: var(--tracking-body); -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
@@ -82,6 +83,8 @@ code { font-family: var(--font-body); }
 .hero__copy { position: absolute; inset: 0 0 auto 0; z-index: 3; display: flex; flex-direction: column; align-items: center; gap: var(--space-lg); padding: calc(var(--space-4xl) - var(--space-md)) var(--gutter) 0; text-align: center; color: var(--hero-ink); }
 .hero__lede { max-width: 34ch; font-size: var(--text-lead); line-height: 1.45; color: var(--hero-soft); }
 .hero__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-sm); margin-top: var(--space-xs); }
+.hero__arc { font-size: var(--text-sm); color: var(--hero-soft); text-underline-offset: 0.3em; transition: color var(--dur-short) var(--ease-out); }
+.hero__arc:hover { color: var(--hero-ink); }
 .get .hero__actions { justify-content: flex-start; margin-top: var(--space-xl); }
 
 .hero__glass { position: relative; margin: 0; background: var(--color-night); color: var(--color-on-night); }
@@ -149,6 +152,14 @@ code { font-family: var(--font-body); }
 .addr--2 { background: var(--addr-2); color: var(--addr-2-ink); }
 .addr--3 { background: var(--addr-3); color: var(--addr-3-ink); }
 .addr--4 { background: var(--addr-4); color: var(--addr-4-ink); }
+
+/* coming from Arc */
+.arc__grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--gap-columns); align-items: center; }
+.arc .needs > div { grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); }
+.arc__shot { margin: 0; }
+.arc__win { position: relative; container-type: inline-size; filter: drop-shadow(0 28px 50px var(--shade-1)) drop-shadow(0 6px 14px var(--shade-2)); }
+.arc__win img { width: 100%; }
+.addr--side { left: 1.6%; top: 6.6%; width: 19.6%; height: 3.4%; padding-left: 1.2cqi; background: var(--addr-side); color: var(--addr-1-ink); }
 
 /* as clear as you want it */
 .clear { padding-top: 0; }
@@ -239,7 +250,7 @@ html:not(.js) [data-loop-toggle] { display: none; }
 [data-loop]:not(.is-running) video { animation-play-state: paused; }
 
 @media (max-width: 60rem) {
-  .clear__grid, .shield__grid, .agents__grid, .get__grid { grid-template-columns: minmax(0, 1fr); gap: var(--space-2xl); }
+  .clear__grid, .arc__grid, .shield__grid, .agents__grid, .get__grid { grid-template-columns: minmax(0, 1fr); gap: var(--space-2xl); }
   .nav { gap: var(--space-md); }
   .nav__link:not([href^="https"]) { display: none; }
   .hero { --sun-d: min(46vw, 34svh); }
@@ -253,7 +264,7 @@ html:not(.js) [data-loop-toggle] { display: none; }
   .nav { position: absolute; }
   .hero__copy { padding-top: var(--space-4xl); }
   .struck { font-size: var(--text-lg); }
-  .facts > div, .needs > div { grid-template-columns: minmax(0, 1fr); gap: var(--space-2xs); }
+  .facts > div, .needs > div, .arc .needs > div { grid-template-columns: minmax(0, 1fr); gap: var(--space-2xs); }
   .table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .table tr { display: grid; padding-block: var(--space-md); border-top: 1px solid var(--color-rule); }
   .table th, .table td { padding: var(--space-3xs) 0; border-top: 0; }
@@ -264,6 +275,6 @@ html:not(.js) [data-loop-toggle] { display: none; }
   .cmd code { font-size: var(--text-xs); }
 }
 @media (prefers-reduced-motion: reduce) {
-  .btn, .chip, .nav__link, .tint__glow, .tint__layer { transition: none; }
+  .btn, .chip, .nav__link, .hero__arc, .tint__glow, .tint__layer { transition: none; }
   .js [data-reveal], .js [data-reveal] .bar-fill { opacity: 1; transform: none; transition: none; }
 }

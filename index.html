@@ -28,7 +28,7 @@
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Cam","alternateName":"Cam Browser","url":"https://cam-browser.github.io/","applicationCategory":"BrowserApplication","operatingSystem":"macOS 26 or later on Apple silicon","softwareRequirements":"macOS 26 or later, Apple silicon","softwareVersion":"0.1.2","description":"A free, open-source Liquid Glass browser for macOS 26 on Apple silicon, built solo by Kerem. Native Swift, 3.4 MB, with an AI helper that runs on your Mac. Not notarized yet.","image":"https://cam-browser.github.io/assets/img/social.png","screenshot":"https://cam-browser.github.io/assets/img/glass-light.webp","downloadUrl":"https://github.com/cam-browser/cam-browser/releases/latest/download/Cam.dmg","license":"https://www.mozilla.org/MPL/2.0/","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Kerem Vidinlisan","url":"https://github.com/keremvdn"},"sameAs":["https://github.com/cam-browser/cam-browser"]}</script>
   <link rel="preload" href="assets/fonts/SpaceMono-BoldItalic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/JetBrainsMono.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=2">
+  <link rel="stylesheet" href="styles.css?v=3">
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -36,6 +36,7 @@
 
   <nav class="nav" aria-label="Main">
     <a class="nav__mark" href="#top" aria-label="Cam, back to the top"><img src="assets/img/icon.png" width="28" height="28" alt="">Cam</a>
+    <a class="nav__link" href="#arc">From Arc</a>
     <a class="nav__link" href="#glass">Glass</a>
     <a class="nav__link" href="#spark">Spark</a>
     <a class="nav__link" href="#agents">Agents</a>
@@ -71,6 +72,7 @@
         <a class="btn" href="https://github.com/cam-browser/cam-browser/releases/latest/download/Cam.dmg">Download for Mac</a>
         <a class="btn btn--quiet" href="https://github.com/cam-browser/cam-browser">Read the source</a>
       </div>
+      <a class="hero__arc" href="#arc">Coming from Arc? Bring your sidebar with you.</a>
     </div>
   </header>
 
@@ -116,6 +118,28 @@
         <figure class="clear__stage" data-reveal>
           <img src="assets/img/frost.webp" width="1600" height="1067" loading="lazy" alt="Cam’s window as frosted glass over the desktop picture.">
           <img class="clear__top" src="assets/img/clear.webp" width="1600" height="1067" loading="lazy" alt="">
+        </figure>
+      </div>
+    </section>
+
+    <section class="section well arc" id="arc">
+      <div class="container arc__grid">
+        <div data-reveal>
+          <h2>Coming from Arc? You’re home.</h2>
+          <p class="lede">Tabs live in a sidebar here too, and <em>one step</em> brings your Arc with you.</p>
+          <dl class="needs">
+            <div><dt>Your sidebar</dt><dd>Pinned and favourite sites arrive as Favorites.</dd></div>
+            <div><dt>Bookmarks, history</dt><dd>Read from Arc on your Mac. Nothing is uploaded.</dd></div>
+            <div><dt>Extensions</dt><dd>The ones you use in Arc, with a list of what each can access.</dd></div>
+            <div><dt>Same keys</dt><dd>⌘T, ⌘L, and ⌘S to hide the sidebar.</dd></div>
+            <div><dt>Not yet</dt><dd>Spaces and split view. Cam is one window for now.</dd></div>
+          </dl>
+        </div>
+        <figure class="arc__shot" data-reveal>
+          <div class="arc__win">
+            <img src="assets/img/sidebar.webp" width="1600" height="1067" loading="lazy" alt="Cam with its tabs in a sidebar on the left and a navy page filling the rest of the window. The sidebar has taken the page’s colour.">
+            <span class="addr addr--side" aria-hidden="true">deepwater.example</span>
+          </div>
         </figure>
       </div>
     </section>
