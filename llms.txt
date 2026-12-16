@@ -1,0 +1,28 @@
+# Cam
+
+> Cam is a free, open-source web browser for macOS, built by one developer (Kerem Vidinlisan). It's written in Swift and uses Apple's WebKit engine: no Chromium, no Electron. The app is 3.4 MB. It requires macOS 26 or later on Apple silicon.
+
+Key facts:
+- Real Liquid Glass window that takes the page's colour, with a frosted-to-clear slider.
+- Tabs in a resizable sidebar or across the top, favorites above the tabs, sleeping tabs, session restore.
+- Imports bookmarks and history from Safari, Chrome, Arc, Dia, Helium, Brave, Edge, Opera, Vivaldi, Firefox and Zen. Imports a passwords CSV into an encrypted vault opened with Touch ID.
+- Runs many Chrome extensions and Safari extensions through WebKit's extension support. Not all Chrome extensions work.
+- Blocks common ads and trackers, rejects cookie banners, strips tracking parameters, sends Global Privacy Control. No telemetry, no accounts.
+- Spark, the AI helper, uses on-device Apple Intelligence by default. Claude, OpenAI-compatible or local models are optional.
+- Optional local MCP server (off by default) so AI agents can open pages, read, click and type in Cam.
+- Benchmark (one run, MacBook Air M2, 10 tabs): 1.82 GB memory vs Chrome 2.42 GB and Arc 2.79 GB. Cam's ad blocker was on and the others had none.
+
+Limits: version 0.1.2, early release. Not notarized by Apple yet (first launch: System Settings → Privacy & Security → Open Anyway). No Spaces/profiles, no pinned tabs or tab groups, one window, no split view, no sync, no iPhone app, no automatic updates. Free, MPL-2.0.
+
+## Pages
+- [Home](https://cam-browser.github.io/): overview, screenshots, download
+- [Coming from Arc](https://cam-browser.github.io/arc-alternative/): what Arc users will find familiar, what's different, what's missing, how to move
+- [Why native](https://cam-browser.github.io/native-mac-browser/): Swift and WebKit vs Chromium/Electron, with measured numbers
+
+## Project
+- [Download Cam.dmg](https://github.com/cam-browser/cam-browser/releases/latest/download/Cam.dmg)
+- [Source code and README](https://github.com/cam-browser/cam-browser)
+- [Benchmarks: method and caveats](https://github.com/cam-browser/cam-browser/blob/main/benchmarks/RESULTS.md)
+- [Privacy](https://github.com/cam-browser/cam-browser/blob/main/PRIVACY.md)
+- [Security](https://github.com/cam-browser/cam-browser/blob/main/SECURITY.md)
+- [Releases](https://github.com/cam-browser/cam-browser/releases)
