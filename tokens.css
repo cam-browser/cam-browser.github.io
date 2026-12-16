@@ -1,0 +1,50 @@
+/* Cam's own look, taken from the launch film (launch-video/film) and the app's intro (Sources/Cam/Intro.swift).
+   Every colour and face on the site is named here. */
+@font-face { font-family: "JetBrains Mono"; src: url("./assets/fonts/JetBrainsMono.woff2") format("woff2"); font-weight: 100 800; font-style: normal; font-display: swap; }
+@font-face { font-family: "Space Mono"; src: url("./assets/fonts/SpaceMono-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+
+:root {
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+  --text-display: clamp(2.5rem, 4.6vw + 0.75rem, 5.25rem);
+  --text-section: clamp(2.125rem, 3.1vw + 0.875rem, 4.25rem);
+  --text-figure: clamp(2.5rem, 3.4vw + 1rem, 4.5rem);
+  --text-title: clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem); --text-lead: clamp(1.0625rem, 0.5vw + 0.9rem, 1.375rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --container: 1360px; --gutter: 64px; --gap-columns: 40px; --section-gap-s: 120px; --section-gap: 152px; --section-gap-l: 184px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+
+  /* the film's paper and ink */
+  --color-paper: oklch(94% 0.005 91); --color-paper-2: oklch(91% 0.009 85); --color-paper-3: oklch(86.6% 0.018 81);
+  --color-ink: oklch(16.4% 0.005 80); --color-ink-2: oklch(27.2% 0.009 67); --color-muted: oklch(44% 0.01 70);
+  --color-rule: oklch(83.5% 0.015 81); --color-bar: oklch(77.2% 0.011 77);
+  --color-accent: oklch(56.6% 0.176 36); --color-accent-ink: oklch(98.5% 0.005 81); --color-focus: oklch(56.6% 0.2 36);
+  --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
+  /* the film's dark scenes */
+  --color-night: oklch(16.4% 0.005 80); --color-night-2: oklch(22% 0.006 80); --color-night-rule: oklch(34% 0.008 75);
+  --color-on-night: oklch(96.5% 0.007 81); --color-on-night-muted: oklch(74% 0.01 73); --color-accent-night: oklch(75.3% 0.155 42);
+  --color-slider: oklch(62% 0.19 258);
+
+  /* the Sunrise sea of the icon, in the order the intro builds it */
+  --sky-night-1: #070d1c; --sky-night-2: #0b1428; --sky-night-3: #101b34;
+  --sky-day-1: #ff8f66; --sky-day-2: #ffd3a0; --sky-day-3: #ffe4bd;
+  --sun: #ff6a33; --sun-halo: #ffc48a; --sun-bloom: #fff1d8;
+  --sea-night-1: #13243f; --sea-night-2: #070d1c; --sea-day-1: #2f74a8; --sea-day-2: #163c61;
+  --sea-bar: #ff9a62; --sea-warm: #ffb070; --horizon: #ffe2bf;
+
+  /* the glow behind the window, one per demo page (c-glass in the film) */
+  --glow-0: #e28058; --glow-1: #203b5e; --glow-2: #101625; --glow-3: #395945; --glow-4: #d9d2c6;
+  --addr-0: #e3a68f; --addr-0-ink: #3a2318; --addr-1: #36485f; --addr-1-ink: #e6edf5; --addr-2: #383b45; --addr-2-ink: #e6e8ef;
+  --addr-3: #43594c; --addr-3-ink: #e8f1ea; --addr-4: #cec8be; --addr-4-ink: #2a2622;
+
+  --font-display: "Space Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --font-body: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --font-outlier: system-ui, -apple-system, sans-serif;
+  --radius-card: 18px; --radius-input: 12px; --radius-pill: 999px; --rule-hair: 1px;
+  --shadow-window: 0 28px 50px color-mix(in oklab, var(--color-ink) 26%, transparent), 0 6px 14px color-mix(in oklab, var(--color-ink) 14%, transparent);
+  --shadow-chip: 0 10px 28px color-mix(in oklab, var(--color-ink) 16%, transparent);
+  --shade-1: color-mix(in oklab, var(--color-ink) 26%, transparent); --shade-2: color-mix(in oklab, var(--color-ink) 14%, transparent);
+  --glass-fill: color-mix(in oklab, var(--color-paper) 62%, transparent);
+  --tracking-display: -0.045em; --tracking-body: -0.02em;
+}

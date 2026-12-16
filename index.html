@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cam, a Liquid Glass browser for Mac</title>
+  <meta name="description" content="Cam is a native Mac browser made of real Liquid Glass. 3.4 MB, free and open source, with an AI helper that runs on your Mac.">
+  <meta name="theme-color" content="#ecebe8">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="canonical" href="https://cam-browser.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Cam, a Liquid Glass browser for Mac">
+  <meta property="og:description" content="Native Swift, 3.4 MB, free and open source. Its AI helper runs on your Mac.">
+  <meta property="og:image" content="https://cam-browser.github.io/assets/img/social.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Cam","alternateName":"Cam Browser","applicationCategory":"BrowserApplication","operatingSystem":"macOS 26 or later","softwareVersion":"0.1.1","description":"A native Liquid Glass browser for macOS with an AI helper that runs on your Mac.","downloadUrl":"https://github.com/cam-browser/cam-browser/releases/latest/download/Cam.dmg","license":"https://www.mozilla.org/MPL/2.0/","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"sameAs":"https://github.com/cam-browser/cam-browser"}</script>
+  <link rel="preload" href="assets/fonts/SpaceMono-BoldItalic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/JetBrainsMono.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <nav class="nav" aria-label="Main">
+    <a class="nav__mark" href="#top" aria-label="Cam, back to the top"><img src="assets/img/icon.png" width="28" height="28" alt="">Cam</a>
+    <a class="nav__link" href="#glass">Glass</a>
+    <a class="nav__link" href="#spark">Spark</a>
+    <a class="nav__link" href="#agents">Agents</a>
+    <a class="nav__link" href="https://github.com/cam-browser/cam-browser">GitHub</a>
+    <a class="btn btn--small" href="https://github.com/cam-browser/cam-browser/releases/latest/download/Cam.dmg">Download</a>
+  </nav>
+
+  <header class="hero" id="top">
+    <div class="hero__stage">
+      <div class="scene" aria-hidden="true">
+        <div class="sky sky--day"></div>
+        <div class="sky sky--night"></div>
+        <div class="sky sky--clip"><div class="bloom"></div><div class="sun"></div></div>
+        <div class="sea">
+          <div class="sea__night"></div>
+          <div class="sea__warm"></div>
+          <i class="bar"></i><i class="bar"></i><i class="bar"></i><i class="bar"></i><i class="bar"></i>
+        </div>
+      </div>
+      <figure class="hero__glass">
+        <picture>
+          <source media="(max-aspect-ratio: 4/5)" srcset="assets/img/clear.webp">
+          <source media="(prefers-color-scheme: dark)" srcset="assets/img/glass-dark-1200.webp 1200w, assets/img/glass-dark.webp 2400w" sizes="100vw">
+          <img src="assets/img/glass-light.webp" srcset="assets/img/glass-light-1200.webp 1200w, assets/img/glass-light.webp 2400w" sizes="100vw" width="2400" height="1350" alt="Cam’s window on a Mac desktop. The whole window is clear glass, so the desktop picture shows through it.">
+        </picture>
+        <figcaption class="hero__means">Cam means <em>glass</em> in Turkish.</figcaption>
+      </figure>
+    </div>
+    <div class="hero__copy">
+      <h1>A browser made of real glass.</h1>
+      <p class="hero__lede">Native Swift, 3.4&nbsp;MB, free. Its AI helper runs on your Mac.</p>
+      <div class="hero__actions">
+        <a class="btn" href="https://github.com/cam-browser/cam-browser/releases/latest/download/Cam.dmg">Download for Mac</a>
+        <a class="btn btn--quiet" href="https://github.com/cam-browser/cam-browser">Read the source</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section tint" id="glass">
+      <div class="container">
+        <div class="head head--center" data-reveal>
+          <h2>The glass takes the page’s colour.</h2>
+          <p class="lede">Open a page and the whole window follows it. <em>It looks native because it is.</em></p>
+        </div>
+        <div class="picker" role="group" aria-label="Open a page" data-reveal>
+          <button class="chip" type="button" aria-pressed="true" data-page="0">Coastline</button>
+          <button class="chip" type="button" aria-pressed="false" data-page="1">Deep Water</button>
+          <button class="chip" type="button" aria-pressed="false" data-page="2">Night Sky</button>
+          <button class="chip" type="button" aria-pressed="false" data-page="3">Small Garden</button>
+          <button class="chip" type="button" aria-pressed="false" data-page="4">Clear</button>
+        </div>
+        <figure class="tint__stage" data-page="0" data-reveal>
+          <div class="tint__glow" aria-hidden="true"></div>
+          <div class="tint__win">
+            <div class="tint__layer is-on"><img src="assets/img/page-0.webp" width="1600" height="1067" alt="Cam with an orange page open. The toolbar and tabs have turned orange too."><span class="addr addr--0" aria-hidden="true">https://coastline.example</span></div>
+            <div class="tint__layer"><img src="assets/img/page-1.webp" width="1600" height="1067" loading="lazy" alt="Cam with a navy page open. The toolbar and tabs have turned navy."><span class="addr addr--1" aria-hidden="true">https://deepwater.example</span></div>
+            <div class="tint__layer"><img src="assets/img/page-2.webp" width="1600" height="1067" loading="lazy" alt="Cam with a near-black page open. The toolbar and tabs have turned dark."><span class="addr addr--2" aria-hidden="true">https://nightsky.example</span></div>
+            <div class="tint__layer"><img src="assets/img/page-3.webp" width="1600" height="1067" loading="lazy" alt="Cam with a green page open. The toolbar and tabs have turned green."><span class="addr addr--3" aria-hidden="true">https://smallgarden.example</span></div>
+            <div class="tint__layer"><img src="assets/img/page-4.webp" width="1600" height="1067" loading="lazy" alt="Cam with a pale page open. The toolbar and tabs have turned pale."><span class="addr addr--4" aria-hidden="true">https://clear.example</span></div>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section clear" id="clear">
+      <div class="container clear__grid">
+        <div class="head" data-reveal>
+          <h2>As clear as you want it.</h2>
+          <p class="lede">One slider, from frosted glass to <em>fully clear</em>. Drag it.</p>
+          <div class="panel">
+            <label for="opacity">Opacity</label>
+            <output for="opacity" id="opacity-out" class="num">85%</output>
+            <input id="opacity" type="range" min="0" max="85" step="1" value="85">
+          </div>
+          <p class="note">Any wallpaper, light or dark. The glass follows your Mac.</p>
+        </div>
+        <figure class="clear__stage" data-reveal>
+          <img src="assets/img/frost.webp" width="1600" height="1067" loading="lazy" alt="Cam’s window as frosted glass over the desktop picture.">
+          <img class="clear__top" src="assets/img/clear.webp" width="1600" height="1067" loading="lazy" alt="">
+        </figure>
+      </div>
+    </section>
+
+    <section class="section night shield" id="privacy">
+      <div class="container shield__grid">
+        <div data-reveal>
+          <h2>Trackers, blocked.</h2>
+          <ul class="struck" aria-label="Examples of blocked trackers">
+            <li><s>doubleclick.net</s></li>
+            <li><s>google-analytics.com</s></li>
+            <li><s>connect.facebook.net</s></li>
+          </ul>
+        </div>
+        <dl class="facts" data-reveal>
+          <div><dt>Cookie banners</dt><dd>Cam presses <em>Reject</em> for you. Never “Accept all”.</dd></div>
+          <div><dt>Clean links</dt><dd>Tracking tags come off every link you open.<code class="url">coastline.example/story<s>?utm_source=newsletter</s></code></dd></div>
+          <div><dt>Passwords</dt><dd>Encrypted on your Mac, filled with <em>Touch ID</em>.</dd></div>
+          <div><dt>Private tabs</dt><dd>Nothing saved, nothing sent to AI. No telemetry anywhere.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section spark" id="spark">
+      <div class="container">
+        <div class="head" data-reveal>
+          <h2>Spark answers on your Mac.</h2>
+          <p class="lede">Ask about any page with ⌘J. With Apple Intelligence it is <em>free</em>, and nothing leaves your Mac.</p>
+        </div>
+        <figure class="spark__shot" data-reveal>
+          <picture>
+            <source media="(max-width: 40rem)" srcset="assets/img/spark-panel.webp" width="640" height="930">
+            <img src="assets/img/spark.webp" width="2000" height="933" loading="lazy" alt="Cam with its own README open. In the sidebar Spark was asked “What makes Cam different from other browsers?” and has answered with six short points, among them a glass window that takes the page’s colour, AI on your Mac, and a 3.4 MB app.">
+          </picture>
+          <figcaption>A real answer, written on this Mac by Apple Intelligence.</figcaption>
+        </figure>
+        <table class="table" data-reveal>
+          <caption class="visually-hidden">The AI services Spark can use</caption>
+          <thead><tr><th scope="col">Spark can use</th><th scope="col">You need</th><th scope="col">Good to know</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Apple Intelligence</th><td>A Mac that has it on</td><td>Free and private. The default.</td></tr>
+            <tr><th scope="row">Anthropic API</th><td>Your own key</td><td>Adds web search for research.</td></tr>
+            <tr><th scope="row">OpenAI-compatible</th><td>A base URL and a model</td><td>OpenAI, OpenRouter, or a local model with Ollama.</td></tr>
+            <tr><th scope="row">Claude Code</th><td>The claude command</td><td>Uses the sign-in you already have.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section well small" id="small">
+      <div class="container">
+        <div class="head" data-reveal>
+          <h2>Small, because it is native.</h2>
+          <p class="lede">Swift on the WebKit already in your Mac. No Electron, no Chromium.</p>
+        </div>
+        <figure class="bars" data-reveal>
+          <table class="bars__table">
+            <caption>App size</caption>
+            <tbody>
+              <tr class="is-cam"><th scope="row">Cam</th><td><span class="bar-fill" style="--w: 0.0038"></span><span class="num">3.4&nbsp;MB</span></td></tr>
+              <tr><th scope="row">Chrome</th><td><span class="bar-fill" style="--w: 0.861"></span><span class="num">769&nbsp;MB</span></td></tr>
+              <tr><th scope="row">Arc</th><td><span class="bar-fill" style="--w: 1"></span><span class="num">893&nbsp;MB</span></td></tr>
+            </tbody>
+          </table>
+          <figcaption>Measured on a MacBook Air M2 with the same ten websites. <a href="https://github.com/cam-browser/cam-browser/blob/main/benchmarks/RESULTS.md">Method and raw numbers</a></figcaption>
+        </figure>
+        <dl class="stats" data-reveal>
+          <div><dt class="num">under 0.5&nbsp;s</dt><dd>to open</dd></div>
+          <div><dt class="num">25%</dt><dd>less memory than Chrome</dd></div>
+          <div><dt class="num">4%</dt><dd>CPU once pages load, where Chrome sat at 62%</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section night agents" id="agents">
+      <div class="container agents__grid">
+        <div class="head" data-reveal>
+          <h2>Let your agent drive.</h2>
+          <p class="lede">Cam has its own MCP server. Claude Code, Cursor and Claude Desktop open pages, read, click and type. <em>Off until you turn it on.</em></p>
+          <div class="cmd">
+            <code id="mcp-cmd">claude mcp add --scope user cam-browser -- "/Applications/Cam.app/Contents/MacOS/cam-mcp"</code>
+            <button class="btn btn--small btn--on-night" type="button" data-copy="mcp-cmd">Copy</button>
+          </div>
+        </div>
+        <figure class="agents__film" data-loop data-reveal>
+          <video src="assets/video/agent.mp4" poster="assets/img/agent-poster.webp" width="1280" height="762" muted loop playsinline preload="none" aria-label="Screen recording: Spark, Cam’s small orange mascot, looks at a page, moves to a link and clicks it while the window’s edges glow orange."></video>
+          <figcaption>
+            <span>A real recording. Spark shows what the agent is doing.</span>
+            <button class="btn btn--small btn--on-night btn--quiet" type="button" data-loop-toggle>Pause</button>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section get" id="get">
+      <div class="container get__grid">
+        <div data-reveal>
+          <img class="get__icon" src="assets/img/icon.png" width="112" height="112" alt="">
+          <h2>Get Cam.</h2>
+          <p class="lede">A Liquid Glass browser for macOS. <em>Free.</em></p>
+          <div class="hero__actions">
+            <a class="btn" href="https://github.com/cam-browser/cam-browser/releases/latest/download/Cam.dmg">Download for Mac</a>
+            <a class="btn btn--quiet" href="https://github.com/cam-browser/cam-browser/releases">All releases</a>
+          </div>
+        </div>
+        <div class="get__how" data-reveal>
+          <h3>Or one line in Terminal</h3>
+          <div class="cmd cmd--paper">
+            <code id="install-cmd">curl -fsSL https://raw.githubusercontent.com/cam-browser/cam-browser/main/install.sh | bash</code>
+            <button class="btn btn--small btn--quiet" type="button" data-copy="install-cmd">Copy</button>
+          </div>
+          <dl class="needs">
+            <div><dt>Needs</dt><dd>macOS&nbsp;26 or later on Apple silicon</dd></div>
+            <div><dt>First launch</dt><dd>Cam is not notarized yet. From the DMG, open System Settings, Privacy &amp; Security, then Open Anyway. The Terminal line skips that.</dd></div>
+            <div><dt>Licence</dt><dd>Mozilla Public License 2.0</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <p class="footer__mark"><img src="assets/img/icon.png" width="28" height="28" alt="">Cam</p>
+      <ul class="footer__links">
+        <li><a href="https://github.com/cam-browser/cam-browser">GitHub</a></li>
+        <li><a href="https://github.com/cam-browser/cam-browser/releases">Releases</a></li>
+        <li><a href="https://github.com/cam-browser/cam-browser/blob/main/PRIVACY.md">Privacy</a></li>
+        <li><a href="https://github.com/cam-browser/cam-browser/blob/main/SECURITY.md">Security</a></li>
+        <li><a href="https://github.com/cam-browser/cam-browser/issues">Report a bug</a></li>
+      </ul>
+      <p class="footer__fine">Cam is an independent project, not affiliated with Apple. “Liquid Glass” describes Apple’s design language. Set in JetBrains Mono and Space Mono.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
