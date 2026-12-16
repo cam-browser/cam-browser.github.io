@@ -21,6 +21,8 @@
 .page section a { color: var(--color-ink); }
 .page section a:hover { color: var(--color-accent); }
 .page code { padding: var(--space-3xs) var(--space-2xs); border-radius: var(--space-2xs); background: var(--color-paper-2); }
+.page__cmd { margin: var(--space-md) 0 0; padding: var(--space-md); overflow-x: auto; border: 1px solid var(--color-rule); border-radius: var(--radius-input); background: var(--color-paper-2); font-size: var(--text-sm); }
+.page .page__cmd code { padding: 0; background: none; white-space: nowrap; }
 .scroll { margin-top: var(--space-lg); overflow-x: auto; }
 .data { width: 100%; min-width: 40rem; border-collapse: collapse; text-align: right; font-variant-numeric: tabular-nums; }
 .data th, .data td { padding: var(--space-sm) var(--space-md) var(--space-sm) 0; border-top: 1px solid var(--color-rule); white-space: nowrap; }
