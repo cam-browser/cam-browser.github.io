@@ -28,7 +28,7 @@
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://cam-browser.github.io/#website","url":"https://cam-browser.github.io/","name":"Cam","alternateName":"Cam Browser","inLanguage":"en","publisher":{"@type":"Person","name":"Kerem Vidinlisan","url":"https://github.com/keremvdn"}},{"@type":"SoftwareApplication","@id":"https://cam-browser.github.io/#app","name":"Cam","alternateName":"Cam Browser","url":"https://cam-browser.github.io/","applicationCategory":"BrowserApplication","operatingSystem":"macOS 26 or later on Apple silicon","softwareRequirements":"macOS 26 or later, Apple silicon","softwareVersion":"0.2.1","description":"A free, open-source Liquid Glass browser for macOS 26 on Apple silicon, built solo by Kerem. Native Swift, 3.8 MB, with an AI helper that runs on your Mac. Not notarized yet.","image":"https://cam-browser.github.io/assets/img/social-2.png","featureList":["Spaces with their own glass colour and logins","Pinned tabs and folders","Command bar","Split View","Peek","Tab archive and Tidy Tabs","Import from Arc","On-device AI helper","Ad and tracker blocking"],"screenshot":"https://cam-browser.github.io/assets/img/glass-light.webp","downloadUrl":"https://github.com/cam-browser/cam-browser/releases/latest/download/Cam.dmg","license":"https://www.mozilla.org/MPL/2.0/","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Kerem Vidinlisan","url":"https://github.com/keremvdn"},"sameAs":["https://github.com/cam-browser/cam-browser"]}]}</script>
   <link rel="preload" href="assets/fonts/SpaceMono-BoldItalic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/JetBrainsMono.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=4">
+  <link rel="stylesheet" href="styles.css?v=5">
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -77,6 +77,19 @@
   </header>
 
   <main id="main">
+    <section class="section film" id="video">
+      <div class="container">
+        <div class="head head--center" data-reveal>
+          <h2>See the glass move.</h2>
+          <p class="lede">What you love in Arc, then in Cam. <em>A minute and a half, with sound.</em></p>
+        </div>
+        <figure class="film__stage" data-reveal>
+          <video src="assets/video/cam-arc.mp4" poster="assets/img/cam-arc-poster.webp" width="1600" height="900" controls playsinline preload="none" aria-label="Film of Cam, with music and on-screen text: spaces, folders, the command bar, Split View and Peek, first in a flat window and then in Cam’s clear glass, followed by Spark, Magnet, measurements and glass colours."></video>
+          <figcaption class="note">Some scenes are sped up and staged with sample pages. Music: Saint-Saëns, “Aquarium”, played by Neal and Nancy O’Doan and the Seattle Youth Symphony under Vilem Sokol, edited, <a href="https://commons.wikimedia.org/wiki/File:Saint-Saens_-_The_Carnival_of_the_Animals_-_07_Aquarium.ogg">from Wikimedia Commons</a>. Music and film: <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>.</figcaption>
+        </figure>
+      </div>
+    </section>
+
     <section class="section see" id="arc">
       <div class="container">
         <div class="head head--center" data-reveal>

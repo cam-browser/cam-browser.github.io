@@ -153,6 +153,11 @@ code { font-family: var(--font-body); }
 .addr--3 { background: var(--addr-3); color: var(--addr-3-ink); }
 .addr--4 { background: var(--addr-4); color: var(--addr-4-ink); }
 
+/* the film */
+.film__stage { max-width: 1160px; margin: var(--space-2xl) auto 0; }
+.film__stage video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: var(--radius-card); background: var(--color-night); box-shadow: var(--shadow-window); }
+.film__stage .note { max-width: 78ch; margin: var(--space-xl) auto 0; text-align: center; }
+
 /* what Arc people look for: one real window, four views */
 .see__stage { position: relative; max-width: 1080px; margin: var(--space-2xl) auto 0; }
 .see__glow { position: absolute; inset: 8% -5% 4%; border-radius: 50%; background: var(--glow-space); filter: blur(80px); opacity: 0.55; }
