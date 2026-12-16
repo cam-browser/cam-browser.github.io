@@ -18,6 +18,7 @@ Limits: version 0.1.2, early release. Not notarized by Apple yet (first launch: 
 - [Home](https://cam-browser.github.io/): overview, screenshots, download
 - [Coming from Arc](https://cam-browser.github.io/arc-alternative/): what Arc users will find familiar, what's different, what's missing, how to move
 - [Why native](https://cam-browser.github.io/native-mac-browser/): Swift and WebKit vs Chromium/Electron, with measured numbers
+- [Install](https://cam-browser.github.io/install/): DMG and Terminal install, the first-launch Open Anyway step, updating, importing
 
 ## Project
 - [Download Cam.dmg](https://github.com/cam-browser/cam-browser/releases/latest/download/Cam.dmg)

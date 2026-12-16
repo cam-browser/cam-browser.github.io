@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Install Cam on your Mac: download and first launch</title>
+  <meta name="description" content="How to install Cam, a free Mac browser for macOS 26 on Apple silicon: DMG or Terminal, plus the one-time Open Anyway step.">
+  <link rel="canonical" href="https://cam-browser.github.io/install/">
+  <meta name="theme-color" content="#ecebe7">
+  <link rel="icon" href="/assets/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Install Cam on your Mac">
+  <meta property="og:description" content="Download the DMG or use one Terminal command, and the one-time Open Anyway step on first launch.">
+  <meta property="og:url" content="https://cam-browser.github.io/install/">
+  <meta property="og:site_name" content="Cam">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://cam-browser.github.io/assets/img/social.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="Cam, a browser for Mac: a clear glass window over a colourful desktop.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Install Cam on your Mac">
+  <meta name="twitter:description" content="Download the DMG or use one Terminal command, and the one-time Open Anyway step on first launch.">
+  <meta name="twitter:image" content="https://cam-browser.github.io/assets/img/social.png">
+  <meta name="twitter:image:alt" content="Cam, a browser for Mac: a clear glass window over a colourful desktop.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://cam-browser.github.io/install/","url":"https://cam-browser.github.io/install/","name":"Install Cam on your Mac: download and first launch","description":"How to install Cam, a free Mac browser for macOS 26 on Apple silicon: DMG or Terminal, plus the one-time Open Anyway step.","inLanguage":"en","datePublished":"2026-12-16T12:00:00+03:00","dateModified":"2026-12-16T12:00:00+03:00","isPartOf":{"@id":"https://cam-browser.github.io/#website"},"about":{"@id":"https://cam-browser.github.io/#app"},"author":{"@type":"Person","name":"Kerem Vidinlisan","url":"https://github.com/keremvdn"},"breadcrumb":{"@id":"https://cam-browser.github.io/install/#breadcrumb"},"primaryImageOfPage":"https://cam-browser.github.io/assets/img/social.png"},{"@type":"BreadcrumbList","@id":"https://cam-browser.github.io/install/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Cam","item":"https://cam-browser.github.io/"},{"@type":"ListItem","position":2,"name":"Install","item":"https://cam-browser.github.io/install/"}]},{"@type":"FAQPage","@id":"https://cam-browser.github.io/install/#faq","mainEntity":[{"@type":"Question","name":"Why does macOS say it can't check Cam for malicious software?","acceptedAnswer":{"@type":"Answer","text":"Cam is a free project that isn't signed or notarized with a paid Apple Developer ID yet. macOS shows this warning for apps it can't check. The source code is public on GitHub, and you can build Cam yourself."}},{"@type":"Question","name":"How do I open Cam after downloading the DMG?","acceptedAnswer":{"@type":"Answer","text":"Open Cam once and click Done in the warning. Then open System Settings → Privacy & Security, scroll down to \"Cam\" was blocked…, click Open Anyway and confirm with your password or Touch ID. You only do this once."}},{"@type":"Question","name":"Is Cam on Homebrew or the Mac App Store?","acceptedAnswer":{"@type":"Answer","text":"No. You install Cam from the DMG on GitHub Releases or with the Terminal command."}},{"@type":"Question","name":"Which Macs can run Cam?","acceptedAnswer":{"@type":"Answer","text":"Macs with Apple silicon running macOS 26 or later. Intel Macs and older versions of macOS aren't supported by the release builds."}},{"@type":"Question","name":"How do I update Cam?","acceptedAnswer":{"@type":"Answer","text":"Cam checks GitHub for a new version once a day and tells you when one is out. To update, run the same Terminal install command again, or choose Cam → Update to Cam x.y… and copy the command from there. Your tabs, history, passwords and settings stay as they are."}},{"@type":"Question","name":"How do I check that the download is intact?","acceptedAnswer":{"@type":"Answer","text":"Each release includes a SHA-256 checksum file next to the DMG. The Terminal install command checks it for you and stops if it doesn't match."}}]}]}</script>
+  <link rel="preload" href="/assets/fonts/SpaceMono-BoldItalic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/JetBrainsMono.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=3">
+  <link rel="stylesheet" href="/pages.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <nav class="nav" aria-label="Main">
+    <a class="nav__mark" href="/" aria-label="Cam, home"><img src="/assets/img/icon-64.png" srcset="/assets/img/icon-64.png 2x, /assets/img/icon.png 3x" width="28" height="28" alt="">Cam</a>
+    <a class="nav__link" href="/#glass">Glass</a>
+    <a class="nav__link" href="/#spark">Spark</a>
+    <a class="nav__link" href="/#agents">Agents</a>
+    <a class="nav__link" href="https://github.com/cam-browser/cam-browser">GitHub</a>
+    <a class="btn btn--small" href="https://github.com/cam-browser/cam-browser/releases/latest/download/Cam.dmg">Download</a>
+  </nav>
+
+  <main id="main" class="page">
+    <article class="container page__body">
+      <nav class="crumb" aria-label="Breadcrumb"><a href="/">Cam</a> › Install</nav>
+      <h1>Install Cam on your Mac</h1>
+      <p class="lede">Cam is a free, open-source browser for macOS, built by one developer and written in Swift. This page shows how to install it, what macOS asks on the first launch and why, and how to update it.</p>
+      <div class="page__actions">
+        <a class="btn" href="https://github.com/cam-browser/cam-browser/releases/latest/download/Cam.dmg">Download Cam for Mac</a>
+        <a class="btn btn--quiet" href="https://github.com/cam-browser/cam-browser">Read the source</a>
+      </div>
+      <p class="page__meta">Free, 3.4&nbsp;MB, macOS&nbsp;26 or later on Apple silicon, version 0.1.2</p>
+
+      <section>
+        <h2>Before you start</h2>
+        <ul>
+          <li>A Mac with Apple silicon, running macOS&nbsp;26 (Tahoe) or later. The release builds are for Apple silicon.</li>
+          <li>Free and open source (<a href="https://www.mozilla.org/MPL/2.0/">MPL-2.0</a>). Current version: 0.1.2.</li>
+          <li>Cam isn't on the Mac App Store or on Homebrew yet.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Option 1: download the DMG</h2>
+        <ol>
+          <li>Download <a href="https://github.com/cam-browser/cam-browser/releases/latest/download/Cam.dmg"><strong>Cam.dmg</strong></a> and open it.</li>
+          <li>Drag <strong>Cam</strong> into <strong>Applications</strong>.</li>
+          <li>Open Cam from Applications. macOS will show a warning on the first launch; see the next section.</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>First launch: the "Open Anyway" step</h2>
+        <p>Cam isn't signed or notarized with a paid Apple Developer ID yet, so when you open it from the DMG, macOS says it can't check Cam for malicious software. To open it anyway:</p>
+        <ol>
+          <li>Click <strong>Done</strong> in that message.</li>
+          <li>Open <strong>System Settings → Privacy &amp; Security</strong> and scroll down to <i>"Cam" was blocked…</i>.</li>
+          <li>Click <strong>Open Anyway</strong> and confirm with your password or Touch ID.</li>
+        </ol>
+        <p>You only do this once. If you'd rather read the code first, it's all on GitHub, and you can <a href="https://github.com/cam-browser/cam-browser#build-from-source">build Cam yourself</a>.</p>
+      </section>
+
+      <section>
+        <h2>Option 2: one line in Terminal</h2>
+        <p>Paste this into Terminal:</p>
+        <pre class="page__cmd" tabindex="0"><code>curl -fsSL https://raw.githubusercontent.com/cam-browser/cam-browser/main/install.sh | bash</code></pre>
+        <p>The script downloads the latest release, checks its SHA-256 checksum, puts Cam in your Applications folder and opens it. It never asks for your password and never touches any other app. You can <a href="https://github.com/cam-browser/cam-browser/blob/main/install.sh">read the script first</a>. The same command updates Cam later.</p>
+      </section>
+
+      <section>
+        <h2>Set up and import</h2>
+        <ul>
+          <li>On first launch, a sunrise, a short tour and a short setup let you choose the tab layout and the AI provider, import from your old browser and make Cam your default browser. Everything can be skipped.</li>
+          <li>Import bookmarks and history from Safari, Chrome, Arc, Dia, Helium, Brave, Edge, Opera, Vivaldi, Firefox and Zen in Settings (⌘,) → Import. Safari's files are protected by macOS: importing from Safari needs Full Disk Access, or you can export your Safari bookmarks (File → Export → Bookmarks) and import that file.</li>
+          <li>Coming from Arc? See the <a href="/arc-alternative/">step-by-step guide</a>.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Updating</h2>
+        <p>Cam checks GitHub for a new version once a day (you can turn this off in Settings → General) and tells you when one is out. To update, run the same install command again, or choose <strong>Cam → Update to Cam x.y…</strong> and copy the command from there. Your tabs, history, passwords and settings stay as they are. All versions are on the <a href="https://github.com/cam-browser/cam-browser/releases">releases page</a>.</p>
+      </section>
+
+      <section class="faq">
+        <h2>Questions</h2>
+        <dl>
+          <dt>Why does macOS say it can't check Cam for malicious software?</dt>
+          <dd>Cam is a free project that isn't signed or notarized with a paid Apple Developer ID yet. macOS shows this warning for apps it can't check. The source code is public on GitHub, and you can build Cam yourself.</dd>
+          <dt>How do I open Cam after downloading the DMG?</dt>
+          <dd>Open Cam once and click Done in the warning. Then open System Settings → Privacy &amp; Security, scroll down to "Cam" was blocked…, click Open Anyway and confirm with your password or Touch ID. You only do this once.</dd>
+          <dt>Is Cam on Homebrew or the Mac App Store?</dt>
+          <dd>No. You install Cam from the DMG on GitHub Releases or with the Terminal command.</dd>
+          <dt>Which Macs can run Cam?</dt>
+          <dd>Macs with Apple silicon running macOS 26 or later. Intel Macs and older versions of macOS aren't supported by the release builds.</dd>
+          <dt>How do I update Cam?</dt>
+          <dd>Cam checks GitHub for a new version once a day and tells you when one is out. To update, run the same Terminal install command again, or choose Cam → Update to Cam x.y… and copy the command from there. Your tabs, history, passwords and settings stay as they are.</dd>
+          <dt>How do I check that the download is intact?</dt>
+          <dd>Each release includes a SHA-256 checksum file next to the DMG. The Terminal install command checks it for you and stops if it doesn't match.</dd>
+        </dl>
+      </section>
+
+      <ul class="page__end">
+        <li><a href="https://github.com/cam-browser/cam-browser/releases/latest/download/Cam.dmg">Download Cam for Mac</a></li>
+        <li><a href="/arc-alternative/">Coming from Arc?</a></li>
+        <li><a href="/native-mac-browser/">Why a native browser?</a></li>
+        <li><a href="/">Back to Cam</a></li>
+      </ul>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <p class="footer__mark"><img src="/assets/img/icon-64.png" srcset="/assets/img/icon-64.png 2x, /assets/img/icon.png 3x" width="28" height="28" alt="">Cam</p>
+      <ul class="footer__links">
+        <li><a href="https://github.com/cam-browser/cam-browser">GitHub</a></li>
+        <li><a href="https://github.com/cam-browser/cam-browser/releases">Releases</a></li>
+        <li><a href="https://github.com/cam-browser/cam-browser/blob/main/PRIVACY.md">Privacy</a></li>
+        <li><a href="https://github.com/cam-browser/cam-browser/blob/main/SECURITY.md">Security</a></li>
+        <li><a href="https://github.com/cam-browser/cam-browser/issues">Report a bug</a></li>
+        <li><a href="/install/">Install</a></li>
+        <li><a href="/arc-alternative/">Coming from Arc</a></li>
+        <li><a href="/native-mac-browser/">Why native</a></li>
+      </ul>
+      <p class="footer__fine">Cam is an independent project, not affiliated with Apple. “Liquid Glass” describes Apple’s design language. Set in JetBrains Mono and Space Mono.</p>
+    </div>
+  </footer>
+</body>
+</html>
