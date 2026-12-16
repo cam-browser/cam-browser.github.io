@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>A native Mac browser in Swift: why Cam is 3.4 MB</title>
+  <title>A native Mac browser in Swift: why Cam is 3.8 MB</title>
   <meta name="description" content="Cam is a lightweight Mac browser written in Swift on Apple's WebKit, with no Chromium or Electron. What native means for size, memory and CPU, measured.">
   <link rel="canonical" href="https://cam-browser.github.io/native-mac-browser/">
   <meta name="theme-color" content="#ecebe7">
@@ -11,7 +11,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
   <meta property="og:type" content="article">
   <meta property="og:title" content="A native Mac browser, written in Swift">
-  <meta property="og:description" content="Swift and WebKit, no Chromium, no Electron. 3.4 MB on disk, with measured memory and CPU numbers and their caveats.">
+  <meta property="og:description" content="Swift and WebKit, no Chromium, no Electron. 3.8 MB on disk, with measured memory and CPU numbers and their caveats.">
   <meta property="og:url" content="https://cam-browser.github.io/native-mac-browser/">
   <meta property="og:site_name" content="Cam">
   <meta property="og:locale" content="en_US">
@@ -22,14 +22,14 @@
   <meta property="og:image:alt" content="Cam, a browser for Mac: a clear glass window over a colourful desktop.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="A native Mac browser, written in Swift">
-  <meta name="twitter:description" content="Swift and WebKit, no Chromium, no Electron. 3.4 MB on disk, with measured memory and CPU numbers and their caveats.">
+  <meta name="twitter:description" content="Swift and WebKit, no Chromium, no Electron. 3.8 MB on disk, with measured memory and CPU numbers and their caveats.">
   <meta name="twitter:image" content="https://cam-browser.github.io/assets/img/social.png">
   <meta name="twitter:image:alt" content="Cam, a browser for Mac: a clear glass window over a colourful desktop.">
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["TechArticle","WebPage"],"@id":"https://cam-browser.github.io/native-mac-browser/","url":"https://cam-browser.github.io/native-mac-browser/","headline":"A native Mac browser, written in Swift","description":"Cam is a lightweight Mac browser written in Swift on Apple's WebKit, with no Chromium or Electron. What native means for size, memory and CPU, measured.","inLanguage":"en","datePublished":"2026-12-16T12:00:00+03:00","dateModified":"2026-12-16T12:00:00+03:00","author":{"@type":"Person","name":"Kerem Vidinlisan","url":"https://github.com/keremvdn"},"publisher":{"@type":"Person","name":"Kerem Vidinlisan","url":"https://github.com/keremvdn"},"image":"https://cam-browser.github.io/assets/img/social.png","about":{"@type":"SoftwareApplication","@id":"https://cam-browser.github.io/#app","name":"Cam","url":"https://cam-browser.github.io/","applicationCategory":"BrowserApplication","operatingSystem":"macOS 26 or later on Apple silicon","softwareVersion":"0.1.2","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},"mainEntityOfPage":"https://cam-browser.github.io/native-mac-browser/","isPartOf":{"@type":"WebSite","@id":"https://cam-browser.github.io/#website","name":"Cam","url":"https://cam-browser.github.io/"},"breadcrumb":{"@id":"https://cam-browser.github.io/native-mac-browser/#breadcrumb"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cam","item":"https://cam-browser.github.io/"},{"@type":"ListItem","position":2,"name":"Why native","item":"https://cam-browser.github.io/native-mac-browser/"}],"@id":"https://cam-browser.github.io/native-mac-browser/#breadcrumb"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What makes a browser native on the Mac?","acceptedAnswer":{"@type":"Answer","text":"Its interface is built with Apple's own frameworks and it uses the system's web engine. Cam's interface is Swift, SwiftUI and AppKit, and its pages are drawn by WebKit, which ships with macOS. There's no bundled Chromium and no Electron."}},{"@type":"Question","name":"Why is Cam only 3.4 MB?","acceptedAnswer":{"@type":"Answer","text":"Cam doesn't carry its own browser engine. It uses the WebKit that's already part of macOS, the way Safari does. Chrome and Arc each bundle a copy of Chromium, which is most of their size."}},{"@type":"Question","name":"Does native mean better battery life?","acceptedAnswer":{"@type":"Answer","text":"We haven't measured battery life directly. In one test with 10 tabs, Cam used less CPU after the pages loaded than Chrome or Arc, which usually helps, but idle wake-ups were about the same as Arc and Safari."}}],"@id":"https://cam-browser.github.io/native-mac-browser/#faq"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["TechArticle","WebPage"],"@id":"https://cam-browser.github.io/native-mac-browser/","url":"https://cam-browser.github.io/native-mac-browser/","headline":"A native Mac browser, written in Swift","description":"Cam is a lightweight Mac browser written in Swift on Apple's WebKit, with no Chromium or Electron. What native means for size, memory and CPU, measured.","inLanguage":"en","datePublished":"2026-12-16T12:00:00+03:00","dateModified":"2026-12-16T12:00:00+03:00","author":{"@type":"Person","name":"Kerem Vidinlisan","url":"https://github.com/keremvdn"},"publisher":{"@type":"Person","name":"Kerem Vidinlisan","url":"https://github.com/keremvdn"},"image":"https://cam-browser.github.io/assets/img/social.png","about":{"@type":"SoftwareApplication","@id":"https://cam-browser.github.io/#app","name":"Cam","url":"https://cam-browser.github.io/","applicationCategory":"BrowserApplication","operatingSystem":"macOS 26 or later on Apple silicon","softwareVersion":"0.2.0","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},"mainEntityOfPage":"https://cam-browser.github.io/native-mac-browser/","isPartOf":{"@type":"WebSite","@id":"https://cam-browser.github.io/#website","name":"Cam","url":"https://cam-browser.github.io/"},"breadcrumb":{"@id":"https://cam-browser.github.io/native-mac-browser/#breadcrumb"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cam","item":"https://cam-browser.github.io/"},{"@type":"ListItem","position":2,"name":"Why native","item":"https://cam-browser.github.io/native-mac-browser/"}],"@id":"https://cam-browser.github.io/native-mac-browser/#breadcrumb"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What makes a browser native on the Mac?","acceptedAnswer":{"@type":"Answer","text":"Its interface is built with Apple's own frameworks and it uses the system's web engine. Cam's interface is Swift, SwiftUI and AppKit, and its pages are drawn by WebKit, which ships with macOS. There's no bundled Chromium and no Electron."}},{"@type":"Question","name":"Why is Cam only 3.8 MB?","acceptedAnswer":{"@type":"Answer","text":"Cam doesn't carry its own browser engine. It uses the WebKit that's already part of macOS, the way Safari does. Chrome and Arc each bundle a copy of Chromium, which is most of their size."}},{"@type":"Question","name":"Does native mean better battery life?","acceptedAnswer":{"@type":"Answer","text":"We haven't measured battery life directly. In one test with 10 tabs, Cam used less CPU after the pages loaded than Chrome or Arc, which usually helps, but idle wake-ups were about the same as Arc and Safari."}}],"@id":"https://cam-browser.github.io/native-mac-browser/#faq"}]}</script>
   <link rel="preload" href="/assets/fonts/SpaceMono-BoldItalic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/JetBrainsMono.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=3">
-  <link rel="stylesheet" href="/pages.css">
+  <link rel="stylesheet" href="/styles.css?v=4">
+  <link rel="stylesheet" href="/pages.css?v=2">
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -64,8 +64,8 @@
       </section>
 
       <section>
-        <h2>Size: 3.4&nbsp;MB</h2>
-        <p>Cam's whole app is 3.4&nbsp;MB on disk. Chrome is 769&nbsp;MB and Arc is 893&nbsp;MB, mostly because each one ships its own copy of Chromium. Measured with <code>du</code> on the .app bundle.</p>
+        <h2>Size: 3.8&nbsp;MB</h2>
+        <p>Cam's whole app is 3.8&nbsp;MB on disk. Chrome is 769&nbsp;MB and Arc is 893&nbsp;MB, mostly because each one ships its own copy of Chromium. Measured with <code>du</code> on the .app bundle.</p>
       </section>
 
       <section>
@@ -81,7 +81,7 @@
               <tr><th scope="row">Processes with 10 tabs</th><td>17</td><td>55</td><td>42</td><td>35</td></tr>
               <tr><th scope="row">Idle CPU wake-ups per second</th><td>147</td><td>307</td><td>142</td><td>142</td></tr>
               <tr><th scope="row">Launch time</th><td>0.45&nbsp;s</td><td>1.16&nbsp;s</td><td>3.04&nbsp;s</td><td>not&nbsp;measured</td></tr>
-              <tr><th scope="row">App size on disk</th><td>3.4&nbsp;MB</td><td>769&nbsp;MB</td><td>893&nbsp;MB</td><td>part&nbsp;of&nbsp;macOS</td></tr>
+              <tr><th scope="row">App size on disk</th><td>3.8&nbsp;MB</td><td>769&nbsp;MB</td><td>893&nbsp;MB</td><td>part&nbsp;of&nbsp;macOS</td></tr>
             </tbody>
           </table>
         </div>
@@ -109,7 +109,7 @@
         <ul>
           <li>WebKit isn't Chromium. A site or extension that only supports Chrome may not work.</li>
           <li>macOS&nbsp;26 or later on Apple silicon only.</li>
-          <li>Cam is an early release (0.1.2): one window, no sync, no automatic updates, and not notarized by Apple yet. <a href="https://github.com/cam-browser/cam-browser#known-gaps">All known gaps</a>.</li>
+          <li>Cam is an early release (0.2.0): one window, no sync, no automatic updates, and not notarized by Apple yet. <a href="https://github.com/cam-browser/cam-browser#known-gaps">All known gaps</a>.</li>
         </ul>
       </section>
 
@@ -118,7 +118,7 @@
         <dl>
           <dt>What makes a browser native on the Mac?</dt>
           <dd>Its interface is built with Apple's own frameworks and it uses the system's web engine. Cam's interface is Swift, SwiftUI and AppKit, and its pages are drawn by WebKit, which ships with macOS. There's no bundled Chromium and no Electron.</dd>
-          <dt>Why is Cam only 3.4 MB?</dt>
+          <dt>Why is Cam only 3.8 MB?</dt>
           <dd>Cam doesn't carry its own browser engine. It uses the WebKit that's already part of macOS, the way Safari does. Chrome and Arc each bundle a copy of Chromium, which is most of their size.</dd>
           <dt>Does native mean better battery life?</dt>
           <dd>We haven't measured battery life directly. In one test with 10 tabs, Cam used less CPU after the pages loaded than Chrome or Arc, which usually helps, but idle wake-ups were about the same as Arc and Safari.</dd>

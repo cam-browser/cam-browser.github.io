@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Cam, a Liquid Glass browser for Mac</title>
-  <meta name="description" content="Cam is a native Mac browser made of real Liquid Glass. 3.4 MB, free and open source, with an AI helper that runs on your Mac.">
+  <meta name="description" content="A native Mac browser made of real Liquid Glass, with spaces, folders, Split View and Arc import. 3.8 MB, free and open source.">
   <link rel="icon" href="assets/favicon.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png">
   <meta name="theme-color" content="#ecebe7">
   <link rel="canonical" href="https://cam-browser.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Cam, a Liquid Glass browser for Mac">
-  <meta property="og:description" content="Native Swift, 3.4 MB, free and open source. Its AI helper runs on your Mac.">
+  <meta property="og:description" content="Spaces, folders, Split View and Arc import in a 3.8 MB native browser. Free and open source.">
   <meta property="og:url" content="https://cam-browser.github.io/">
   <meta property="og:site_name" content="Cam">
   <meta property="og:locale" content="en_US">
@@ -22,13 +22,13 @@
   <meta property="og:image:alt" content="Cam, a browser for Mac: a clear glass window over a colourful desktop.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Cam, a Liquid Glass browser for Mac">
-  <meta name="twitter:description" content="Native Swift, 3.4 MB, free and open source, built solo. Its AI helper runs on your Mac.">
+  <meta name="twitter:description" content="Spaces, folders, Split View and Arc import in a 3.8 MB native browser. Free, open source, built solo.">
   <meta name="twitter:image" content="https://cam-browser.github.io/assets/img/social.png">
   <meta name="twitter:image:alt" content="Cam, a browser for Mac: a clear glass window over a colourful desktop.">
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://cam-browser.github.io/#website","url":"https://cam-browser.github.io/","name":"Cam","alternateName":"Cam Browser","inLanguage":"en","publisher":{"@type":"Person","name":"Kerem Vidinlisan","url":"https://github.com/keremvdn"}},{"@type":"SoftwareApplication","@id":"https://cam-browser.github.io/#app","name":"Cam","alternateName":"Cam Browser","url":"https://cam-browser.github.io/","applicationCategory":"BrowserApplication","operatingSystem":"macOS 26 or later on Apple silicon","softwareRequirements":"macOS 26 or later, Apple silicon","softwareVersion":"0.1.2","description":"A free, open-source Liquid Glass browser for macOS 26 on Apple silicon, built solo by Kerem. Native Swift, 3.4 MB, with an AI helper that runs on your Mac. Not notarized yet.","image":"https://cam-browser.github.io/assets/img/social.png","screenshot":"https://cam-browser.github.io/assets/img/glass-light.webp","downloadUrl":"https://github.com/cam-browser/cam-browser/releases/latest/download/Cam.dmg","license":"https://www.mozilla.org/MPL/2.0/","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Kerem Vidinlisan","url":"https://github.com/keremvdn"},"sameAs":["https://github.com/cam-browser/cam-browser"]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://cam-browser.github.io/#website","url":"https://cam-browser.github.io/","name":"Cam","alternateName":"Cam Browser","inLanguage":"en","publisher":{"@type":"Person","name":"Kerem Vidinlisan","url":"https://github.com/keremvdn"}},{"@type":"SoftwareApplication","@id":"https://cam-browser.github.io/#app","name":"Cam","alternateName":"Cam Browser","url":"https://cam-browser.github.io/","applicationCategory":"BrowserApplication","operatingSystem":"macOS 26 or later on Apple silicon","softwareRequirements":"macOS 26 or later, Apple silicon","softwareVersion":"0.2.0","description":"A free, open-source Liquid Glass browser for macOS 26 on Apple silicon, built solo by Kerem. Native Swift, 3.8 MB, with an AI helper that runs on your Mac. Not notarized yet.","image":"https://cam-browser.github.io/assets/img/social.png","featureList":["Spaces with their own glass colour and logins","Pinned tabs and folders","Command bar","Split View","Peek","Tab archive and Tidy Tabs","Import from Arc","On-device AI helper","Ad and tracker blocking"],"screenshot":"https://cam-browser.github.io/assets/img/glass-light.webp","downloadUrl":"https://github.com/cam-browser/cam-browser/releases/latest/download/Cam.dmg","license":"https://www.mozilla.org/MPL/2.0/","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Kerem Vidinlisan","url":"https://github.com/keremvdn"},"sameAs":["https://github.com/cam-browser/cam-browser"]}]}</script>
   <link rel="preload" href="assets/fonts/SpaceMono-BoldItalic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/JetBrainsMono.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="stylesheet" href="styles.css?v=4">
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -67,16 +67,78 @@
     </div>
     <div class="hero__copy">
       <h1>A browser made of real glass.</h1>
-      <p class="hero__lede">Native Swift, 3.4&nbsp;MB, free. Its AI helper runs on your Mac.</p>
+      <p class="hero__lede">Spaces, folders and Split View in native Swift. 3.8&nbsp;MB, free.</p>
       <div class="hero__actions">
         <a class="btn" href="https://github.com/cam-browser/cam-browser/releases/latest/download/Cam.dmg" data-goatcounter-click="download" data-goatcounter-title="Download Cam.dmg">Download for Mac</a>
         <a class="btn btn--quiet" href="https://github.com/cam-browser/cam-browser">Read the source</a>
       </div>
-      <a class="hero__arc" href="#arc">Coming from Arc? Bring your sidebar with you.</a>
+      <a class="hero__arc" href="#arc">Coming from Arc? Your spaces come too.</a>
     </div>
   </header>
 
   <main id="main">
+    <section class="section see" id="arc">
+      <div class="container">
+        <div class="head head--center" data-reveal>
+          <h2>Coming from Arc? You’re home.</h2>
+          <p class="lede">Spaces, folders, Split View, Peek and the ⌘T bar. <em>All here, in real glass.</em></p>
+        </div>
+        <div class="picker" role="group" aria-label="Show a feature" data-reveal>
+          <button class="chip" type="button" aria-pressed="true" data-view="0">Spaces and folders</button>
+          <button class="chip" type="button" aria-pressed="false" data-view="1">Split View</button>
+          <button class="chip" type="button" aria-pressed="false" data-view="2">Peek</button>
+          <button class="chip" type="button" aria-pressed="false" data-view="3">Command bar</button>
+        </div>
+        <figure class="see__stage" data-reveal>
+          <div class="see__glow" aria-hidden="true"></div>
+          <div class="see__win">
+            <img class="see__layer is-on" src="assets/img/arc-spaces.webp" width="1600" height="1013" alt="A space called Lisbon trip in Cam’s sidebar: two pinned tabs, an open folder called Places with three sites, a closed folder called Food, and three open tabs. The glass is the space’s own blue.">
+            <img class="see__layer" src="assets/img/arc-split.webp" width="1600" height="1013" loading="lazy" alt="Two pages side by side in one Cam window, with a handle between them.">
+            <img class="see__layer" src="assets/img/arc-peek.webp" width="1600" height="1013" loading="lazy" alt="A link opened as a card over the page it came from, with buttons to ask Spark, open it beside the page or keep it as a tab.">
+            <img class="see__layer" src="assets/img/arc-bar.webp" width="1600" height="1013" loading="lazy" alt="Cam’s command bar with “lis” typed in it, listing open tabs to switch to, a search and pages from history.">
+          </div>
+          <figcaption class="see__say" aria-live="polite">
+            <span class="is-on">Each part of your life gets its own tabs, pinned sites and folders.</span>
+            <span>Hold ⌥ and click a link. It opens beside the page.</span>
+            <span>Hold ⇧ and click a link. Look, then press Esc to let it go.</span>
+            <span>Press ⌘T. Find a tab, a page or a command in one field.</span>
+          </figcaption>
+        </figure>
+        <div class="trio" data-reveal>
+          <div class="trio__say">
+            <h3>Every space has its own glass.</h3>
+            <p>Its own colour, and its own logins if you want a second account. Switch with ⌃1 to ⌃9.</p>
+          </div>
+          <img src="assets/img/arc-work-900.webp" width="900" height="570" loading="lazy" alt="The Work space: Cam’s glass is orange.">
+          <img src="assets/img/arc-reading-900.webp" width="900" height="570" loading="lazy" alt="The Reading space: Cam’s glass is green.">
+        </div>
+        <p class="note see__note"><a href="/arc-alternative/">Everything Arc people ask about Cam</a>. Pages shown: Wikipedia (CC BY-SA) and GitHub.</p>
+      </div>
+    </section>
+
+    <section class="section well arc" id="move">
+      <div class="container arc__grid">
+        <div data-reveal>
+          <h2>One step brings your Arc.</h2>
+          <p class="lede">Choose Arc in the setup. Cam reads its files <em>on your Mac</em>, and nothing is uploaded.</p>
+          <dl class="needs">
+            <div><dt>Spaces</dt><dd>With their names, pinned tabs and folders.</dd></div>
+            <div><dt>Favorites</dt><dd>The sites above your spaces, plus bookmarks and history.</dd></div>
+            <div><dt>Extensions</dt><dd>The ones you use in Arc, with a list of what each can access.</dd></div>
+            <div><dt>Same keys</dt><dd>⌘T, ⌘L, ⌃1 to ⌃9, and ⌘S to hide the sidebar.</dd></div>
+            <div><dt>Not yet</dt><dd>More than one window, and sync between Macs.</dd></div>
+          </dl>
+          <p class="note"><a href="/arc-alternative/">The full guide to moving from Arc</a></p>
+        </div>
+        <figure class="arc__shot" data-reveal>
+          <div class="arc__win">
+            <img src="assets/img/sidebar.webp" width="1600" height="1067" loading="lazy" alt="Cam with its tabs in a sidebar on the left and a navy page filling the rest of the window. The sidebar has taken the page’s colour.">
+            <span class="addr addr--side" aria-hidden="true">deepwater.example</span>
+          </div>
+        </figure>
+      </div>
+    </section>
+
     <section class="section tint" id="glass">
       <div class="container">
         <div class="head head--center" data-reveal>
@@ -122,29 +184,6 @@
       </div>
     </section>
 
-    <section class="section well arc" id="arc">
-      <div class="container arc__grid">
-        <div data-reveal>
-          <h2>Coming from Arc? You’re home.</h2>
-          <p class="lede">Tabs live in a sidebar here too, and <em>one step</em> brings your Arc with you.</p>
-          <dl class="needs">
-            <div><dt>Your sidebar</dt><dd>Pinned and favourite sites arrive as Favorites.</dd></div>
-            <div><dt>Bookmarks, history</dt><dd>Read from Arc on your Mac. Nothing is uploaded.</dd></div>
-            <div><dt>Extensions</dt><dd>The ones you use in Arc, with a list of what each can access.</dd></div>
-            <div><dt>Same keys</dt><dd>⌘T, ⌘L, and ⌘S to hide the sidebar.</dd></div>
-            <div><dt>Not yet</dt><dd>Spaces and split view. Cam is one window for now.</dd></div>
-          </dl>
-          <p class="note"><a href="/arc-alternative/">The full guide to moving from Arc</a></p>
-        </div>
-        <figure class="arc__shot" data-reveal>
-          <div class="arc__win">
-            <img src="assets/img/sidebar.webp" width="1600" height="1067" loading="lazy" alt="Cam with its tabs in a sidebar on the left and a navy page filling the rest of the window. The sidebar has taken the page’s colour.">
-            <span class="addr addr--side" aria-hidden="true">deepwater.example</span>
-          </div>
-        </figure>
-      </div>
-    </section>
-
     <section class="section night shield" id="privacy">
       <div class="container shield__grid">
         <div data-reveal>
@@ -173,7 +212,7 @@
         <figure class="spark__shot" data-reveal>
           <picture>
             <source media="(max-width: 40rem)" srcset="assets/img/spark-panel.webp" width="640" height="930">
-            <img src="assets/img/spark.webp" width="2000" height="933" loading="lazy" alt="Cam with its own README open. In the sidebar Spark was asked “What makes Cam different from other browsers?” and has answered with six short points, among them a glass window that takes the page’s colour, AI on your Mac, and a 3.4 MB app.">
+            <img src="assets/img/spark.webp" width="2000" height="933" loading="lazy" alt="Cam with its own README open. In the sidebar Spark was asked “What makes Cam different from other browsers?” and has answered with six short points, among them a glass window that takes the page’s colour, AI on your Mac, and a 3.8 MB app.">
           </picture>
           <figcaption>A real answer, written on this Mac by Apple Intelligence.</figcaption>
         </figure>
@@ -200,7 +239,7 @@
           <table class="bars__table">
             <caption>App size</caption>
             <tbody>
-              <tr class="is-cam"><th scope="row">Cam</th><td><span class="bar-fill" style="--w: 0.0038"></span><span class="num">3.4&nbsp;MB</span></td></tr>
+              <tr class="is-cam"><th scope="row">Cam</th><td><span class="bar-fill" style="--w: 0.0043"></span><span class="num">3.8&nbsp;MB</span></td></tr>
               <tr><th scope="row">Chrome</th><td><span class="bar-fill" style="--w: 0.861"></span><span class="num">769&nbsp;MB</span></td></tr>
               <tr><th scope="row">Arc</th><td><span class="bar-fill" style="--w: 1"></span><span class="num">893&nbsp;MB</span></td></tr>
             </tbody>
@@ -280,7 +319,7 @@
     </div>
   </footer>
 
-  <script src="script.js" defer></script>
+  <script src="script.js?v=4" defer></script>
   <script data-goatcounter="https://cam-browser.goatcounter.com/count" async src="/count.js"></script>
 </body>
 </html>

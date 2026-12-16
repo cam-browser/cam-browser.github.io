@@ -9,12 +9,21 @@ document.querySelectorAll('[data-reveal]').forEach((el) => seen.observe(el));
 // "The glass takes the page's colour": swap the real capture and the glow behind it.
 const stage = document.querySelector('.tint__stage');
 const layers = document.querySelectorAll('.tint__layer');
-const chips = document.querySelectorAll('.picker .chip');
+const chips = document.querySelectorAll('.tint .picker .chip');
 chips.forEach((chip) => chip.addEventListener('click', () => {
   const page = chip.dataset.page;
   chips.forEach((c) => c.setAttribute('aria-pressed', String(c === chip)));
   layers.forEach((layer, i) => layer.classList.toggle('is-on', String(i) === page));
   stage.dataset.page = page;
+}));
+
+// "Coming from Arc": swap the real capture and the line under it.
+const views = document.querySelectorAll('.see .picker .chip');
+views.forEach((chip) => chip.addEventListener('click', () => {
+  views.forEach((c) => c.setAttribute('aria-pressed', String(c === chip)));
+  for (const set of ['.see__layer', '.see__say span']) {
+    document.querySelectorAll(set).forEach((el, i) => el.classList.toggle('is-on', String(i) === chip.dataset.view));
+  }
 }));
 
 // "As clear as you want it": the slider fades between two real captures (85% and 0%).
