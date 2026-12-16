@@ -6,13 +6,26 @@
   <title>Cam, a Liquid Glass browser for Mac</title>
   <meta name="description" content="Cam is a native Mac browser made of real Liquid Glass. 3.4 MB, free and open source, with an AI helper that runs on your Mac.">
   <link rel="icon" href="assets/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png">
+  <meta name="theme-color" content="#ecebe7">
   <link rel="canonical" href="https://cam-browser.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Cam, a Liquid Glass browser for Mac">
   <meta property="og:description" content="Native Swift, 3.4 MB, free and open source. Its AI helper runs on your Mac.">
+  <meta property="og:url" content="https://cam-browser.github.io/">
+  <meta property="og:site_name" content="Cam">
+  <meta property="og:locale" content="en_US">
   <meta property="og:image" content="https://cam-browser.github.io/assets/img/social.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="Cam, a browser for Mac: a clear glass window over a colourful desktop.">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Cam","alternateName":"Cam Browser","applicationCategory":"BrowserApplication","operatingSystem":"macOS 26 or later","softwareVersion":"0.1.2","description":"A native Liquid Glass browser for macOS with an AI helper that runs on your Mac.","downloadUrl":"https://github.com/cam-browser/cam-browser/releases/latest/download/Cam.dmg","license":"https://www.mozilla.org/MPL/2.0/","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"sameAs":"https://github.com/cam-browser/cam-browser"}</script>
+  <meta name="twitter:title" content="Cam, a Liquid Glass browser for Mac">
+  <meta name="twitter:description" content="Native Swift, 3.4 MB, free and open source, built solo. Its AI helper runs on your Mac.">
+  <meta name="twitter:image" content="https://cam-browser.github.io/assets/img/social.png">
+  <meta name="twitter:image:alt" content="Cam, a browser for Mac: a clear glass window over a colourful desktop.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Cam","alternateName":"Cam Browser","url":"https://cam-browser.github.io/","applicationCategory":"BrowserApplication","operatingSystem":"macOS 26 or later on Apple silicon","softwareRequirements":"macOS 26 or later, Apple silicon","softwareVersion":"0.1.2","description":"A free, open-source Liquid Glass browser for macOS 26 on Apple silicon, built solo by Kerem. Native Swift, 3.4 MB, with an AI helper that runs on your Mac. Not notarized yet.","image":"https://cam-browser.github.io/assets/img/social.png","screenshot":"https://cam-browser.github.io/assets/img/glass-light.webp","downloadUrl":"https://github.com/cam-browser/cam-browser/releases/latest/download/Cam.dmg","license":"https://www.mozilla.org/MPL/2.0/","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Kerem Vidinlisan","url":"https://github.com/keremvdn"},"sameAs":["https://github.com/cam-browser/cam-browser"]}</script>
   <link rel="preload" href="assets/fonts/SpaceMono-BoldItalic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/JetBrainsMono.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css?v=2">
@@ -46,7 +59,7 @@
         <picture>
           <source media="(max-aspect-ratio: 4/5)" srcset="assets/img/clear.webp">
           <source media="(prefers-color-scheme: dark)" srcset="assets/img/glass-dark-1200.webp 1200w, assets/img/glass-dark.webp 2400w" sizes="100vw">
-          <img src="assets/img/glass-light.webp" srcset="assets/img/glass-light-1200.webp 1200w, assets/img/glass-light.webp 2400w" sizes="100vw" width="2400" height="1350" alt="Cam’s window on a Mac desktop. The whole window is clear glass, so the desktop picture shows through it.">
+          <img src="assets/img/glass-light.webp" fetchpriority="high" srcset="assets/img/glass-light-1200.webp 1200w, assets/img/glass-light.webp 2400w" sizes="100vw" width="2400" height="1350" alt="Cam’s window on a Mac desktop. The whole window is clear glass, so the desktop picture shows through it.">
         </picture>
         <figcaption class="hero__means">Cam means <em>glass</em> in Turkish.</figcaption>
       </figure>
