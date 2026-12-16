@@ -42,3 +42,10 @@
 .page__shot { margin: var(--space-2xl) 0 0; }
 .page__shot img { display: block; width: 100%; height: auto; filter: drop-shadow(0 18px 34px var(--shade-1)); }
 .page__shot figcaption { margin-top: var(--space-md); font-size: var(--text-sm); color: var(--color-muted); }
+
+.page .share { margin-top: var(--space-xl); }
+.page .share .share__title { font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); }
+.page .share .share__list { display: flex; flex-wrap: wrap; gap: var(--space-xs) var(--space-md); margin: var(--space-sm) 0 0; padding: 0; list-style: none; font-size: var(--text-sm); }
+.page .share .share__list a, .page .share .share__copy { color: var(--color-ink); text-decoration: underline; text-underline-offset: 3px; }
+.page .share .share__list a:hover, .page .share .share__copy:hover { color: var(--color-accent); }
+.page .share .share__copy { padding: 0; border: 0; background: none; font: inherit; cursor: pointer; }
