@@ -248,6 +248,9 @@ html:not(.js) [data-loop-toggle] { display: none; }
 /* get Cam */
 .get__grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--gap-columns); align-items: start; }
 .get__icon { margin-bottom: var(--space-lg); }
+/* Product Hunt's own embed card: its markup stays as they give it, so only the site's type is undone here. */
+.get__hunt { margin-top: var(--space-xl); letter-spacing: normal; }
+.get__hunt h3, .get__hunt p, .get__hunt a { font-family: inherit; letter-spacing: inherit; }
 .needs { display: grid; margin: var(--space-xl) 0 0; }
 .needs > div { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 9fr); gap: var(--space-md); padding-block: var(--space-md); border-top: 1px solid var(--color-rule); }
 .needs dt { font-weight: 700; }
