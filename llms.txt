@@ -13,7 +13,7 @@ Key facts:
 - Optional local MCP server (off by default) so AI agents can open pages, read, click and type in Cam.
 - Benchmark (one run, MacBook Air M2, 10 tabs): 1.82 GB memory vs Chrome 2.42 GB and Arc 2.79 GB. Cam's ad blocker was on and the others had none.
 
-Limits: version 0.2.3, early release. Not notarized by Apple yet (first launch: System Settings → Privacy & Security → Open Anyway). One window, no page translation, no sync, no iPhone app, no automatic updates. Free, MPL-2.0.
+Limits: version 0.2.4, early release. Not notarized by Apple yet (first launch: System Settings → Privacy & Security → Open Anyway). One window, no page translation, no sync, no iPhone app, no automatic updates. Free, MPL-2.0.
 
 ## Pages
 - [Home](https://cam-browser.github.io/): overview, screenshots, download
