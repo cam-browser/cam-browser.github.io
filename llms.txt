@@ -6,7 +6,7 @@ Key facts:
 - Real Liquid Glass window that takes the page's colour, with a frosted-to-clear slider.
 - Spaces (each with its own tabs, optional glass colour and optional separate logins), pinned tabs and folders, a command bar on ⌘T, Split View for two pages, Peek, an optional archive for tabs you haven't looked at, Tidy Tabs.
 - Tabs in a resizable sidebar or across the top, favorites above the tabs, sleeping tabs, session restore.
-- Imports bookmarks and history from Safari, Chrome, Arc, Dia, Helium, Brave, Edge, Opera, Vivaldi, Firefox and Zen; from Arc also spaces, pinned tabs and folders. Imports a passwords CSV into an encrypted vault opened with Touch ID.
+- Imports bookmarks and history from Safari, Chrome, Dia, Helium, Brave, Edge, Opera, Vivaldi, Firefox and Zen, or from a bookmarks HTML file. Imports a passwords CSV into an encrypted vault opened with Touch ID.
 - Runs many Chrome extensions and Safari extensions through WebKit's extension support. Not all Chrome extensions work.
 - Blocks common ads and trackers, rejects cookie banners, strips tracking parameters, sends Global Privacy Control. No telemetry, no accounts.
 - Spark, the AI helper, uses on-device Apple Intelligence by default. Claude, OpenAI-compatible or local models are optional.
