@@ -13,13 +13,13 @@ Key facts:
 - Optional local MCP server (off by default) so AI agents can open pages, read, click and type in Cam.
 - Benchmark (one run, MacBook Air M2, 10 tabs): 1.82 GB memory vs Chrome 2.42 GB and Arc 2.79 GB. Cam's ad blocker was on and the others had none.
 
-Limits: version 0.2.5, early release. Not notarized by Apple yet (first launch: System Settings → Privacy & Security → Open Anyway). One window, no page translation, no sync, no iPhone app, no automatic updates. Free, MPL-2.0.
+Limits: version 0.2.5, early release. Signed and notarized by Apple from 0.2.5. One window, no page translation, no sync, no iPhone app, no automatic updates. Free, MPL-2.0.
 
 ## Pages
 - [Home](https://cam-browser.github.io/): overview, screenshots, download
 - [Coming from Arc](https://cam-browser.github.io/arc-alternative/): what Arc users will find familiar, what's different, what's missing, how to move
 - [Why native](https://cam-browser.github.io/native-mac-browser/): Swift and WebKit vs Chromium/Electron, with measured numbers
-- [Install](https://cam-browser.github.io/install/): DMG and Terminal install, the first-launch Open Anyway step, updating, importing
+- [Install](https://cam-browser.github.io/install/): DMG and Terminal install, first launch, updating, importing
 
 ## Project
 - [Download Cam.dmg](https://github.com/cam-browser/cam-browser/releases/latest/download/Cam.dmg)
